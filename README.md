@@ -14,7 +14,7 @@
 ## About Me
 
 <samp>
-Hello, I'm Taha, a 17-year-old Software Engineering first-year student.
+Hello, I'm Taha, a 18-year-old Software Engineering first-year student.
 </samp>
 
 ## Technologies I use
