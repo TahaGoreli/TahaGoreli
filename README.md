@@ -1,4 +1,4 @@
-
+apa
 # <img src="https://i.pinimg.com/originals/f0/79/b7/f079b7480336d4287c653d1f490c983f.gif" width="50px"> <img width="50%" src= "https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&background=FF6AAA00&vCenter=false&multiline=true&width=435&height=30&lines=Hi+there%2C+I'am+TAHA"><img align="right" width="15%" src="https://komarev.com/ghpvc/?username=luluwux&color=191717">
 
 <div align="center">
@@ -14,7 +14,7 @@
 ## About Me
 
 <samp>
-Hello, I'm Taha, a 18-year-old Software Engineering first-year student.
+Hello, I'm Taha, Software Engineering Student | Java, C++ & Mobile App Development | Unity & Game Dev
 </samp>
 
 ## Technologies I use
